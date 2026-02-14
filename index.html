@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Sweet Valentine's Day 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Hearts Animation -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Scattered Polaroids (dynamically injected by JavaScript) -->
+    <div id="scatteredPolaroids"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="film-grain"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Happy</span>
+                <span class="title-line delay-1">Valentine's</span>
+                <span class="title-line delay-2">Day</span>
+            </h1>
+            <div class="heart-divider">
+                <svg viewBox="0 0 32 32" width="40" height="40">
+                    <path d="M16 28.5s-10-6-10-12.5c0-3.5 2.5-6 6-6 2 0 3.5 1 4 2.5.5-1.5 2-2.5 4-2.5 3.5 0 6 2.5 6 6 0 6.5-10 12.5-10 12.5z" fill="currentColor"/>
+                </svg>
+            </div>
+            <p class="hero-subtitle">A Collection of Sweet Moments & Sweeter Recipes</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <svg viewBox="0 0 24 24" width="20" height="20">
+                <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Valentine's Message Section -->
+    <section class="message-section">
+        <div class="love-letter">
+            <div class="letter-header">
+                <div class="stamp">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <p class="letter-date">February 14, 2026</p>
+            </div>
+            <div class="letter-content">
+                <p class="letter-greeting">Happy Valentine's Day, my pookums!</p>
+                <div class="letter-body">
+                    <p>Every day, you make me the happiest person in the world. I love you more than I could ever express.</p>
+                    <p>I'm so grateful to have you in my life. I love every silly moment we share together, and I'm so excited to for all of the moments to come!</p>
+                    <p>Here's to my lovebug, and to all the sweet adventures that lie ahead!</p>
+                </div>
+                <p class="letter-signature">
+                    Love<br/>
+                    <span class="signature-name">Your Pookums 🫎</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="recipes-section">
+        <div class="section-header">
+            <h2 class="section-title">Sweet Recipes to Make Together</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Six delicious Ninja Creami recipes perfect for a romantic date night</p>
+        </div>
+
+        <div class="recipes-grid">
+            <!-- Recipe 1: Strawberry Ice Cream -->
+            <div class="recipe-card" data-recipe="1">
+                <div class="recipe-image strawberry">
+                    <div class="recipe-icon">🍓</div>
+                </div>
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Classic Strawberry Ice Cream</h3>
+                    <p class="recipe-description">Sweet, creamy, and bursting with fresh berry flavor—perfect for Valentine's Day. This simple recipe uses just 3 ingredients!</p>
+                    <div class="recipe-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span>24h freeze time</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">👥</span>
+                            <span>2 servings</span>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul>
+                            <li>2 cups fresh strawberries, quartered</li>
+                            <li>1/2 cup heavy cream</li>
+                            <li>1/4 cup sugar</li>
+                        </ul>
+                    </div>
+                    <div class="recipe-source">
+                        <a href="https://www.atasteofmadness.com/3-ingredient-ninja-creami-strawberry-ice-cream/" target="_blank" rel="noopener">View Full Recipe →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 2: Death by Chocolate -->
+            <div class="recipe-card" data-recipe="2">
+                <div class="recipe-image chocolate">
+                    <div class="recipe-icon">🍫</div>
+                </div>
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Death by Chocolate Ice Cream</h3>
+                    <p class="recipe-description">Rich, indulgent chocolate ice cream with brownie chunks and chocolate chips. A chocolate lover's dream for sharing!</p>
+                    <div class="recipe-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span>24h freeze time</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">👥</span>
+                            <span>2 servings</span>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul>
+                            <li>1 cup chocolate milk</li>
+                            <li>1 cup heavy cream</li>
+                            <li>2 tbsp cocoa powder</li>
+                            <li>Brownie chunks & chocolate chips</li>
+                        </ul>
+                    </div>
+                    <div class="recipe-source">
+                        <a href="https://www.sharkninja.com/death-by-chocolate-ice-cream/REC3781.html" target="_blank" rel="noopener">View Full Recipe →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 3: Raspberry Cheesecake -->
+            <div class="recipe-card" data-recipe="3">
+                <div class="recipe-image raspberry">
+                    <div class="recipe-icon">🫐</div>
+                </div>
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Raspberry Cheesecake Ice Cream</h3>
+                    <p class="recipe-description">Decadent and romantic! This creamy cheesecake ice cream with raspberry swirls is rich, indulgent, and perfect for two.</p>
+                    <div class="recipe-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span>24h freeze time</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">👥</span>
+                            <span>2 servings</span>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul>
+                            <li>1 cup cream cheese, softened</li>
+                            <li>3/4 cup heavy cream</li>
+                            <li>1/2 cup raspberries</li>
+                            <li>Graham cracker crumbs</li>
+                        </ul>
+                    </div>
+                    <div class="recipe-source">
+                        <a href="https://laraclevenger.com/ninja-creami-recipes/" target="_blank" rel="noopener">View Full Recipe →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 4: Peanut Butter Cup -->
+            <div class="recipe-card" data-recipe="4">
+                <div class="recipe-image peanut">
+                    <div class="recipe-icon">🥜</div>
+                </div>
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Peanut Butter Cup Ice Cream</h3>
+                    <p class="recipe-description">Creamy peanut butter base loaded with peanut butter cup pieces. High-protein and absolutely delicious for sharing!</p>
+                    <div class="recipe-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span>24h freeze time</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">👥</span>
+                            <span>2 servings</span>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul>
+                            <li>1 cup milk of choice</li>
+                            <li>1/3 cup peanut butter</li>
+                            <li>1/4 cup protein powder</li>
+                            <li>Peanut butter cups, chopped</li>
+                        </ul>
+                    </div>
+                    <div class="recipe-source">
+                        <a href="https://happihomemade.com/peanut-butter-cup-ninja-creami-recipe/" target="_blank" rel="noopener">View Full Recipe →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 5: Tiramisu -->
+            <div class="recipe-card" data-recipe="5">
+                <div class="recipe-image tiramisu">
+                    <div class="recipe-icon">☕</div>
+                </div>
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Tiramisu Ice Cream</h3>
+                    <p class="recipe-description">Sophisticated and romantic! Creamy coffee flavors with a hint of cocoa, inspired by the classic Italian dessert.</p>
+                    <div class="recipe-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span>24h freeze time</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">👥</span>
+                            <span>2 servings</span>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul>
+                            <li>1 cup heavy cream</li>
+                            <li>1/2 cup strong coffee, cooled</li>
+                            <li>1/4 cup mascarpone cheese</li>
+                            <li>Cocoa powder for dusting</li>
+                        </ul>
+                    </div>
+                    <div class="recipe-source">
+                        <a href="https://thebigmansworld.com/ninja-creami-recipes/" target="_blank" rel="noopener">View Full Recipe →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 6: Cookies and Cream -->
+            <div class="recipe-card" data-recipe="6">
+                <div class="recipe-image cookies">
+                    <div class="recipe-icon">🍪</div>
+                </div>
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Cookies & Cream Ice Cream</h3>
+                    <p class="recipe-description">Classic crowd-pleaser! Creamy vanilla base loaded with chocolate sandwich cookie pieces. Perfect for cookie lovers!</p>
+                    <div class="recipe-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span>24h freeze time</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">👥</span>
+                            <span>2 servings</span>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <h4>Ingredients:</h4>
+                        <ul>
+                            <li>1 cup heavy cream</li>
+                            <li>1 cup whole milk</li>
+                            <li>2 tbsp cream cheese</li>
+                            <li>Chocolate sandwich cookies</li>
+                        </ul>
+                    </div>
+                    <div class="recipe-source">
+                        <a href="https://www.sharkninja.com/cookies-cream-ice-cream/REC3603.html" target="_blank" rel="noopener">View Full Recipe →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-heart">Made with ❤️ for Valentine's Day 2026</p>
+            <p class="footer-note">By Your Pookums</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
